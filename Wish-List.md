@@ -1,4 +1,4 @@
-[ ] Capteur température
-[ ] Capteur humidité
-[ ] µController
-[ ] E/R RF
+* Capteur température
+* Capteur humidité
+* µController
+* E/R RF
